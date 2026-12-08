@@ -13,6 +13,10 @@ is 1.5.2. You can update by downloading from https://www.terraform.io/downloads.
 nicolay@nicolay-VirtualBox:~$
 ```
 
+### Инструменты и дополнительные материалы, которые пригодятся для выполнения задания
+
+1. Репозиторий с ссылкой на зеркало для установки и настройки Terraform: [ссылка](https://github.com/netology-code/devops-materials).
+2. Установка docker: [ссылка](https://docs.docker.com/engine/install/ubuntu/).
 
 ### Задание 1
 
