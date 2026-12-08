@@ -21,12 +21,14 @@ nicolay@nicolay-VirtualBox:~$
 ### Задание 1
 
 
-1. Перейдите в каталог [**src**](https://github.com/netology-code/ter-homeworks/tree/main/01/src). Скачайте все необходимые зависимости, использованные в проекте. 
-- Ответ:
+1. Перейдите в каталог [**src**](https://github.com/netology-code/ter-homeworks/tree/main/01/src).
+   Скачайте все необходимые зависимости, использованные в проекте. 
+   Ответ:
+  
 ```Bash
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$ terraform init
+vm@VirtualBox:~/ter-homeworks/01/src$
+vm@VirtualBox:~/ter-homeworks/01/src$
+vm@VirtualBox:~/ter-homeworks/01/src$ terraform init
 
 Initializing the backend...
 
@@ -45,7 +47,7 @@ should now work.
 If you ever set or change modules or backend configuration for Terraform,
 rerun this command to reinitialize your working directory. If you forget, other
 commands will detect it and remind you to do so if necessary.
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
+vm@VirtualBox:~/ter-homeworks/01/src$
 ```
 2. Изучите файл **.gitignore**. В каком terraform файле согласно этому .gitignore допустимо сохранить личную, секретную информацию?
 - Ответ:
@@ -101,20 +103,20 @@ nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
   Необъявленная переменная окружения в имени контейнера - в качестве исправления указал имя контейнера "terraform_nginx"
 5. Выполните код. В качестве ответа приложите вывод команды ```docker ps```
 ```Bash
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$ docker ps
+vm@VirtualBox:~/ter-homeworks/01/src$
+vm@VirtualBox:~/ter-homeworks/01/src$ docker ps
 CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                  NAMES
 d5c000f0ff3c   021283c8eb95   "/docker-entrypoint.…"   19 seconds ago   Up 12 seconds   0.0.0.0:8000->80/tcp   terraform_nginx
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
+vm@VirtualBox:~/ter-homeworks/01/src$
 ```
 6. Замените имя docker-контейнера в блоке кода на ```hello_world```, выполните команду ```terraform apply -auto-approve```.
 Объясните своими словами, в чем может быть опасность применения ключа  ```-auto-approve``` ? В качестве ответа дополнительно приложите вывод команды ```docker ps```
 - Ответ: При применение ключа перестает выводить и спрашивать сообщение о применение изменения, т.е в автоматическом режиме применяет конфигурацию. В таком случае если в коде закралась ошибка, то исправить её на данном этапе не предоставится возможным. 
 ```Bash
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$ docker ps
+vm@VirtualBox:~/ter-homeworks/01/src$ docker ps
 CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                  NAMES
 1c72d9d251ba   021283c8eb95   "/docker-entrypoint.…"   13 seconds ago   Up 12 seconds   0.0.0.0:8000->80/tcp   hello_world
-nicolay@nicolay-VirtualBox:~/ter-homeworks/01/src$
+vm@VirtualBox:~/ter-homeworks/01/src$
 ```
 7. Уничтожьте созданные ресурсы с помощью **terraform**. Убедитесь, что все ресурсы удалены. Приложите содержимое файла **terraform.tfstate**. 
 - Ответ:
